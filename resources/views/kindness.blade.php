@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -25,9 +26,7 @@
             --shadow: 0 18px 55px rgba(68, 58, 42, .09);
         }
 
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
 
         html {
             scroll-behavior: smooth;
@@ -42,10 +41,7 @@
             line-height: 1.65;
         }
 
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
+        a { color: inherit; text-decoration: none; }
 
         .wrap {
             width: min(1120px, calc(100% - 44px));
@@ -106,9 +102,7 @@
             font-weight: 600;
         }
 
-        .nav-links a:hover {
-            color: var(--green-dark);
-        }
+        .nav-links a:hover { color: var(--green-dark); }
 
         .nav-cta {
             background: var(--green);
@@ -117,9 +111,7 @@
             border-radius: 999px;
         }
 
-        .hero {
-            padding: 76px 0 68px;
-        }
+        .hero { padding: 76px 0 68px; }
 
         .hero-grid {
             display: grid;
@@ -136,13 +128,8 @@
             text-transform: uppercase;
         }
 
-        h1, h2, h3, p {
-            margin-top: 0;
-        }
-
-        h1, h2 {
-            font-family: 'Playfair Display', Georgia, serif;
-        }
+        h1, h2, h3, p { margin-top: 0; }
+        h1, h2 { font-family: 'Playfair Display', Georgia, serif; }
 
         h1 {
             font-size: clamp(44px, 6vw, 74px);
@@ -152,10 +139,7 @@
             max-width: 680px;
         }
 
-        h1 em {
-            color: var(--green);
-            font-style: normal;
-        }
+        h1 em { color: var(--green); font-style: normal; }
 
         .hero-copy {
             max-width: 540px;
@@ -269,15 +253,8 @@
             font-size: 25px;
         }
 
-        .spark.one {
-            left: 39px;
-            top: 91px;
-        }
-
-        .spark.two {
-            bottom: 47px;
-            right: 53px;
-        }
+        .spark.one { left: 39px; top: 91px; }
+        .spark.two { bottom: 47px; right: 53px; }
 
         .float-note {
             position: absolute;
@@ -298,13 +275,8 @@
             font-weight: 500;
         }
 
-        .section {
-            padding: 74px 0;
-        }
-
-        .section-white {
-            background: var(--paper);
-        }
+        .section { padding: 74px 0; }
+        .section-white { background: var(--paper); }
 
         .section-head {
             max-width: 650px;
@@ -362,9 +334,7 @@
             text-transform: uppercase;
         }
 
-        .intro-text p {
-            color: var(--muted);
-        }
+        .intro-text p { color: var(--muted); }
 
         .mini-points {
             display: grid;
@@ -428,6 +398,15 @@
             margin-bottom: 0;
         }
 
+        .member-list {
+            color: var(--muted);
+            font-size: 13px;
+            padding-left: 22px;
+            margin: 10px 0 0;
+        }
+
+        .member-list li { padding: 3px 0; }
+
         .identity {
             background: var(--sage);
             border-radius: 24px;
@@ -463,9 +442,7 @@
             text-transform: uppercase;
         }
 
-        .identity-item strong {
-            font-size: 14px;
-        }
+        .identity-item strong { font-size: 14px; }
 
         .gallery {
             display: grid;
@@ -547,43 +524,22 @@
             font-size: 11px;
         }
 
-        /* Tampilan tablet */
         @media (max-width: 820px) {
             .hero-grid {
                 grid-template-columns: 1fr;
                 gap: 22px;
             }
 
-            .hero {
-                padding: 55px 0 42px;
-            }
-
-            .hero-art {
-                min-height: 330px;
-            }
-
-            .art-card {
-                min-height: 315px;
-            }
-
-            .intro-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .identity {
-                grid-template-columns: 1fr;
-            }
-
-            .gallery {
-                grid-template-columns: repeat(2, 1fr);
-            }
+            .hero { padding: 55px 0 42px; }
+            .hero-art { min-height: 330px; }
+            .art-card { min-height: 315px; }
+            .intro-grid { grid-template-columns: 1fr; }
+            .identity { grid-template-columns: 1fr; }
+            .gallery { grid-template-columns: repeat(2, 1fr); }
         }
 
-        /* Tampilan HP */
         @media (max-width: 600px) {
-            .wrap {
-                width: min(100% - 30px, 1120px);
-            }
+            .wrap { width: min(100% - 30px, 1120px); }
 
             .nav {
                 min-height: 64px;
@@ -602,102 +558,54 @@
                 font-size: 12px;
             }
 
-            .nav-cta {
-                padding: 7px 12px;
-            }
-
-            .hero {
-                padding: 42px 0 32px;
-            }
-
-            h1 {
-                font-size: clamp(42px, 12vw, 58px);
-            }
-
-            .hero-copy {
-                font-size: 14px;
-            }
-
-            .hero-art {
-                min-height: 275px;
-            }
+            .nav-cta { padding: 7px 12px; }
+            .hero { padding: 42px 0 32px; }
+            h1 { font-size: clamp(42px, 12vw, 58px); }
+            .hero-copy { font-size: 14px; }
+            .hero-art { min-height: 275px; }
 
             .art-card {
                 min-height: 260px;
                 border-radius: 46% 46% 22px 22px;
             }
 
-            .art-words {
-                font-size: 29px;
-            }
+            .art-words { font-size: 29px; }
+            .sun { width: 75px; height: 75px; top: 28px; right: 31px; }
+            .float-note { right: 0; bottom: 0; }
+            .section { padding: 54px 0; }
+            .mini-points { grid-template-columns: 1fr; }
+            .details-grid { grid-template-columns: 1fr; }
+            .identity { padding: 24px; }
+            .identity-list { grid-template-columns: 1fr; }
+            .gallery { gap: 9px; }
+            .photo, .photo img { min-height: 145px; }
+            .quote-card { min-height: 205px; padding: 25px; }
+            .quote-card p { font-size: 22px; }
+            .closing { padding: 60px 0; }
+        }
 
-            .sun {
-                width: 75px;
-                height: 75px;
-                top: 28px;
-                right: 31px;
-            }
-
-            .float-note {
-                right: 0;
-                bottom: 0;
-            }
-
-            .section {
-                padding: 54px 0;
-            }
-
-            .mini-points {
-                grid-template-columns: 1fr;
-            }
-
-            .details-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .identity {
-                padding: 24px;
-            }
-
-            .identity-list {
-                grid-template-columns: 1fr;
-            }
-
-            .gallery {
-                gap: 9px;
-            }
-
-            .photo,
-            .photo img {
-                min-height: 145px;
-            }
-
-            .quote-card {
-                min-height: 205px;
-                padding: 25px;
-            }
-
-            .quote-card p {
-                font-size: 22px;
-            }
-
-            .closing {
-                padding: 60px 0;
-            }
+        .brand-logo {
+          width: 48px;
+          height: 48px;
+          object-fit: contain;
+          flex-shrink: 0;
         }
     </style>
 </head>
 
 <body>
-
     <!-- NAVBAR -->
     <header class="topbar">
         <div class="wrap nav">
             <a class="brand" href="#beranda">
-                <span class="brand-mark">K</span>
+               <img
+                 class="brand-logo"
+                 src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHzw5pYryvD2vGmtSeJyv9W1p2j3E8KlAiS-nF74A2v7nvG-34V_N-5Hh4bLLCentHPlp6ElDGQo5vO9fkGMcnLuK3dUFs7c4Lf7MaSTeCcCAvameE4RSnBIB1F5Z7dWNvgzj-eWcreSLF/s320/LOGO%2BSMKN4%2B2015.png"
+                 alt="Logo SMK Negeri 4 Tasikmalaya"
+>
                 <span>
                     KINDNESS PROJECT
-                    <small>MADRASAH AL HASANAH</small>
+                    <small>SMKN 4 TASIKMALAYA</small>
                 </span>
             </a>
 
@@ -718,12 +626,11 @@
             <div class="wrap hero-grid">
                 <div>
                     <div class="eyebrow">
-                        Satu langkah kecil, dampak yang berarti
+                        Suatu Aksi Kecil Yang Berdampak
                     </div>
 
                     <h1>
-                        Mulai dari hati,<br>
-                        <em>sebarkan kebaikan.</em>
+                        Apa Sih Kindness Project Itu?
                     </h1>
 
                     <p class="hero-copy">
@@ -743,7 +650,7 @@
                     </div>
                 </div>
 
-                <div class="hero-art" aria-label="Ilustrasi pesan kebaikan">
+                <div class="hero-art">
                     <div class="art-card">
                         <div class="sun"></div>
                         <span class="spark one">✳</span>
@@ -754,7 +661,7 @@
                             is a beautiful<br>
                             beginning.
 
-                            <span>Madrasah Al Hasanah</span>
+                            <span>Membersihkan Madrasah Al Hasanah</span>
                         </div>
                     </div>
 
@@ -781,7 +688,6 @@
                 </div>
 
                 <div class="intro-text">
-                    <div class="eyebrow">Apa itu Kindness Project?</div>
 
                     <h2>
                         Kebaikan tidak harus menunggu hal besar.
@@ -803,18 +709,15 @@
 
                     <div class="mini-points">
                         <div class="mini-point">
-                            <strong>Peduli</strong>
-                            <span>Peka terhadap sekitar</span>
+                            <strong>#KindnessProject</strong>
                         </div>
 
                         <div class="mini-point">
-                            <strong>Berbagi</strong>
-                            <span>Memberi dengan tulus</span>
+                            <strong>#kokurikulerN4</strong>
                         </div>
 
                         <div class="mini-point">
-                            <strong>Bersama</strong>
-                            <span>Menciptakan dampak positif</span>
+                            <strong>#SMKN4TSK</strong>
                         </div>
                     </div>
                 </div>
@@ -830,79 +733,83 @@
                     <div class="eyebrow">Rencana kegiatan</div>
 
                     <h2>
-                        Dari ide menjadi aksi nyata.
+                        MENJADIKAN MADRASAH BERSIH DAN NYAMAN 
                     </h2>
 
-                    <p>
-                        Lima bagian utama yang menjadi dasar perencanaan
-                        Kindness Project kelompok kami.
-                    </p>
                 </div>
 
                 <div class="details-grid">
 
+                    <!-- IDENTITAS KELOMPOK -->
                     <article class="detail-card">
                         <div class="number">01</div>
-
-                        <h3>Identitas Kelompok</h3>
+                        <h3>Kebutuhan Yang Dibutuhkan</h3>
 
                         <p>
-                            <strong>Judul proyek:</strong> [Isi judul proyek]<br>
-                            <strong>Kelas:</strong> [Isi kelas]<br>
-                            <strong>Anggota:</strong> [Isi nama seluruh anggota kelompok]
+                            <strong>Kami melihat area Madrasah Al-Hasanah 
+                                sering dipenuhi sampah dan debu, 
+                                terutama di halaman, dan di ruangan.
+                                Karena sering digunakan untuk belajar
+                                dan diadakannya acara, kondisi yang kurang 
+                                bersih membuat kegiatan menjadi tidak 
+                                nyaman.</strong>
                         </p>
                     </article>
 
                     <article class="detail-card">
                         <div class="number">02</div>
-
                         <h3>Gagasan dan Rencana Aksi</h3>
-
                         <p>
-                            [Jelaskan gagasan kebaikan yang akan dilakukan
-                            dan tahapan rencana kegiatannya.]
+                           Kami akan gotong royong 
+                           membersihkan Madrasah 
+                           Al-Hasanah. Langkahnya: 
+                           menyapu ruang, membersihkan halaman 
+                           dari debu, merapikan karpet, 
+                           serta membuang sampah pada 
+                           tempatnya.
                         </p>
                     </article>
 
                     <article class="detail-card">
                         <div class="number">03</div>
-
                         <h3>Alasan Memilih Kegiatan</h3>
-
                         <p>
-                            [Ceritakan alasan kelompok memilih kegiatan ini
-                            dan masalah atau kebutuhan yang ingin dibantu.]
+                           Madrasah adalah tempat belajar 
+                           dan beribadah ataupun di adakannya 
+                           suatu acara. Jika kotor, 
+                           anak-anak yang belajar dan 
+                           orang orang yang datang jadi 
+                           tidak fokus, dan yang beribadah 
+                           jadi kurang khusyuk. Kami 
+                           memahami pengurus madrasah juga 
+                           kewalahan karena keterbatasan 
+                           waktu dan tenaga.
                         </p>
                     </article>
 
                     <article class="detail-card">
                         <div class="number">04</div>
-
                         <h3>Bentuk Aksi dan Penerima Manfaat</h3>
-
                         <p>
-                            [Jelaskan bentuk aksi kebaikan serta siapa yang
-                            akan menerima manfaat dari kegiatan.]
+                           Orang-orang yang 
+                           datang ke Madrasah Al-Hasanah, 
+                           dan lingkungan sekitar madrasah.
                         </p>
                     </article>
 
                     <article class="detail-card">
                         <div class="number">05</div>
-
                         <h3>Waktu, Tempat, dan Sumber Daya</h3>
-
                         <p>
-                            <strong>Waktu:</strong> [Isi tanggal/waktu]<br>
-                            <strong>Tempat:</strong> [Isi lokasi]<br>
-                            <strong>Alat dan sumber daya:</strong> [Isi kebutuhan kegiatan]
+                            <strong>Waktu:</strong> 17 Desember 2026<br>
+                            <strong>Tempat:</strong> Madrasah Al-Hasanah <br>
+                            <strong>Alat dan sumber daya:</strong> Sapu, Lap Kering, Tenaga
                         </p>
                     </article>
 
                     <article class="detail-card">
                         <div class="number">06</div>
-
                         <h3>Harapan Kegiatan</h3>
-
                         <p>
                             Menumbuhkan kebiasaan peduli, mempererat
                             kebersamaan, dan menghadirkan manfaat yang
@@ -919,33 +826,40 @@
             <div class="wrap identity">
 
                 <div>
-                    <div class="eyebrow">Di balik proyek ini</div>
-
-                    <h2>
-                        Kenalan dengan kelompok kami.
-                    </h2>
+                    <h2>Kenalan Dengan Kami Yuk??</h2>
                 </div>
 
                 <div class="identity-list">
 
                     <div class="identity-item">
                         <span>Nama kelompok</span>
-                        <strong>[Isi nama kelompok]</strong>
+                        <strong>KELOMPOK 4-KELAS XI PPLG 4-SMK NEGERI 4 TASIKMALAYA</strong>
                     </div>
 
                     <div class="identity-item">
-                        <span>Kelas</span>
-                        <strong>[Isi kelas]</strong>
+                        <span>Anggota</span>
+                        <strong>
+                            <ul>
+                                <li>Syahrini Rojab Sulaeman</li>
+                                <li>Tiara Dwi Pebriyani</li>
+                                <li>Siti Agustin Nurajijah</li>
+                                <li>Syifa Sasqiyya</li>
+                                <li>Dina Deswita Aulia</li>
+                                <li>Resa Marhasari</li>
+                                <li>Nazril Gzio Ramadhan</li>
+                                <li>Niko AlMughti</li>
+                            </ul>
+                        </strong>
                     </div>
 
                     <div class="identity-item">
-                        <span>Madrasah</span>
+                        <span>Tempat</span>
                         <strong>Madrasah Al Hasanah</strong>
                     </div>
 
                     <div class="identity-item">
                         <span>Judul proyek</span>
-                        <strong>[Isi judul proyek]</strong>
+                        <strong>Madrasah Bersih, Hati Tenang-Aksi Kecil untuk Madrasah</strong>
                     </div>
 
                 </div>
@@ -959,14 +873,7 @@
                 <div class="section-head">
                     <div class="eyebrow">Cerita dalam gambar</div>
 
-                    <h2>
-                        Dokumentasi aksi kebaikan.
-                    </h2>
-
-                    <p>
-                        Tambahkan foto dan video asli kegiatan kelompok
-                        pada bagian ini.
-                    </p>
+                    <h2>Dokumentasi aksi kebersihan.</h2>
                 </div>
 
                 <div class="gallery">
@@ -1025,14 +932,9 @@
                             src="{{ asset('videos/kindness.mp4') }}"
                             type="video/mp4"
                         >
-
-                        Browser kamu belum mendukung pemutar video.
                     </video>
 
                     <p class="video-note">
-                        Video dokumentasi: simpan file kegiatan dengan nama
-                        <strong>kindness.mp4</strong> di folder
-                        <strong>public/videos/</strong>.
                     </p>
                 </div>
 
@@ -1048,15 +950,10 @@
                 </div>
 
                 <h2>
-                    Jadikan kebaikan sebagai kebiasaan,
-                    bukan hanya sebuah kegiatan.
+                    Kebaikan tidak harus besar.
+                    Membersihkan tempat belajar 
+                    adalah aksi kecil yang dampaknya nyata.
                 </h2>
-
-                <p>
-                    Terima kasih telah mengunjungi website Kindness Project
-                    kami. Semoga langkah sederhana ini menginspirasi lebih
-                    banyak kebaikan.
-                </p>
 
             </div>
         </section>
@@ -1064,7 +961,7 @@
     </main>
 
     <footer>
-        © {{ date('Y') }} Kindness Project · Madrasah Al Hasanah
+        © {{ date('Y') }} Kindness Project · Madrasah Al Hasanah - Kelompok 4 SMKN 4 TASIKMALAYA
     </footer>
 
 </body>
